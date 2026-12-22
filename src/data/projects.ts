@@ -12,6 +12,7 @@ export const PROJECTS: Project[] = [
       'Dar ao projeto uma publicação digital leve e confortável no celular, onde o editor cadastra e publica matérias no painel e cada publicação reconstrói o site automaticamente.',
     technologies: ['Astro', 'React', 'TypeScript', 'Tailwind', 'Sanity', 'Vercel'],
     github: 'https://github.com/eduardolopesPDA/jornal-fala',
+    demo: 'https://jornalfala.com.br/',
   },
   {
     id: 'metallica-fan-page',
