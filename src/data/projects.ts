@@ -24,6 +24,7 @@ export const PROJECTS: Project[] = [
       'Estudo de design e animação: manter a mesma estrutura em cinco páginas e ainda assim fazer cada uma parecer um disco diferente, com efeitos em canvas, áudio sintetizado e narrativa em capítulos.',
     technologies: ['Astro', 'JavaScript', 'GSAP', 'Canvas', 'Web Audio API'],
     github: 'https://github.com/eduardolopesPDA/Metallica-Fan-Page',
+    demo: 'https://metallica-fan-site.vercel.app/',
   },
   {
     id: 'cn-toon-vault',

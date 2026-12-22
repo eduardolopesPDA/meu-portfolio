@@ -158,7 +158,7 @@ export function ProjectPanel() {
                       rel="noreferrer"
                       className="rounded-md border border-tube px-4 py-2.5 text-sm font-semibold text-tube hover:bg-tube hover:text-tolex"
                     >
-                      Abrir demonstração
+                      Abrir site
                     </a>
                   )}
                 </div>
