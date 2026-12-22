@@ -3,37 +3,37 @@ import type { Project } from '../types'
 // Imagens opcionais: coloque em /public/projects e use image: '/projects/arquivo.webp'
 export const PROJECTS: Project[] = [
   {
-    id: 'conteinerizacao-web-solutions',
+    id: 'jornal-fala',
     string: 'E2',
-    title: 'Web Solutions',
+    title: 'Jornal Fala',
     description:
-      'Prova de conceito de conteinerização e orquestração: um formulário no Apache envia mensagens para uma API no Nginx, tudo rodando em Docker e Kubernetes.',
+      'Site do jornal universitário feito por estudantes da UFRRJ (Seropédica): reportagens, autores, fotos e vídeos, com publicação feita por um painel de conteúdo, sem mexer em código.',
     problem:
-      'Modernizar a infraestrutura da Web Solutions Ltda., mostrando como imagens Docker e a orquestração com Kubernetes facilitam implantação, escala e gerenciamento.',
-    technologies: ['Docker', 'Kubernetes', 'Nginx', 'Apache', 'JavaScript', 'Shell'],
-    github: 'https://github.com/eduardolopesPDA/conteinerizacao-web-solutions',
+      'Dar ao projeto uma publicação digital leve e confortável no celular, onde o editor cadastra e publica matérias no painel e cada publicação reconstrói o site automaticamente.',
+    technologies: ['Astro', 'React', 'TypeScript', 'Tailwind', 'Sanity', 'Vercel'],
+    github: 'https://github.com/eduardolopesPDA/jornal-fala',
   },
   {
-    id: 'coderv',
+    id: 'metallica-fan-page',
     string: 'A2',
-    title: 'CodeRV',
+    title: 'Metallica 1983–1991',
     description:
-      'Sistema de revisão de código que combina análise estática (ESLint e Ruff) com análise por IA, usando as regras de negócio cadastradas pelo time como fonte de verdade.',
+      'Site de fã sobre os cinco primeiros álbuns do Metallica: uma home com linha do tempo e uma página para cada disco, cada uma com visual, efeitos e som próprios.',
     problem:
-      'Ajudar desenvolvedores solo e times a garantir a qualidade do código sem que a IA invente regras: ela compara o código com o que foi cadastrado e pergunta quando há dúvida.',
-    technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Tailwind'],
-    github: 'https://github.com/eduardolopesPDA/CodeRV',
+      'Estudo de design e animação: manter a mesma estrutura em cinco páginas e ainda assim fazer cada uma parecer um disco diferente, com efeitos em canvas, áudio sintetizado e narrativa em capítulos.',
+    technologies: ['Astro', 'JavaScript', 'GSAP', 'Canvas', 'Web Audio API'],
+    github: 'https://github.com/eduardolopesPDA/Metallica-Fan-Page',
   },
   {
-    id: 'sistema-banco-faculdade',
+    id: 'cn-toon-vault',
     string: 'D3',
-    title: 'Banco de Dados Acadêmico',
+    title: 'CN Toon Vault',
     description:
-      'Modelagem e implementação de um banco SQL para gestão acadêmica: alunos, cursos, matérias, professores, turmas e notas.',
+      'Marketplace de NFTs temático do Cartoon Network, com catálogo, carrinho, cupons, checkout com carteira e atualizações em tempo real, além de uma versão como extensão de navegador.',
     problem:
-      'Dar a uma faculdade uma estrutura sólida para acompanhar o desempenho de cada aluno por turma, com chaves primárias e estrangeiras garantindo a integridade dos dados.',
-    technologies: ['MySQL', 'SQL', 'Modelagem de dados'],
-    github: 'https://github.com/eduardolopesPDA/sistema-de-banco-de-dados-para-faculdade',
+      'Solução de um desafio front-end: construir um fluxo de compra completo sem back-end, simulando a API com MSW e cobrindo cenários de falha (rede lenta, erro de servidor, transação recusada) com testes unitários, E2E e Lighthouse.',
+    technologies: ['React', 'TypeScript', 'Vite', 'TanStack', 'Tailwind', 'MSW', 'Playwright', 'Vitest'],
+    github: 'https://github.com/eduardolopesPDA/desafio-frontend',
   },
   {
     id: 'reuse',
