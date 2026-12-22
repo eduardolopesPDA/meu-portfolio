@@ -7,7 +7,7 @@ export const PROJECTS: Project[] = [
     string: 'E2',
     title: 'Jornal Fala',
     description:
-      'Site do jornal universitário feito por estudantes da UFRRJ (Seropédica): reportagens, autores, fotos e vídeos, com publicação feita por um painel de conteúdo, sem mexer em código.',
+      'Projeto freelancer feito em colaboração com estudantes de Jornalismo da UFRRJ (Seropédica): o site do jornal universitário, com reportagens, autores, fotos e vídeos, e publicação feita por um painel de conteúdo, sem mexer em código.',
     problem:
       'Dar ao projeto uma publicação digital leve e confortável no celular, onde o editor cadastra e publica matérias no painel e cada publicação reconstrói o site automaticamente.',
     technologies: ['Astro', 'React', 'TypeScript', 'Tailwind', 'Sanity', 'Vercel'],
